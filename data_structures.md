@@ -243,18 +243,3 @@ System.out.println(ages); // {Ava=20, Ben=22}
 | LinkedHashMap | Insertion order | Keys: no | Ordered key lookup |
 | TreeMap | Sorted key order | Keys: no | Sorted key lookup |
 
-## Time complexity: common operations
-
-The values below are typical averages or general cases.
-
-| Structure | Add | Remove | Access/find |
-|---|---|---|---|
-| Array | $O(n)$ | $O(n)$ | $O(1)$ |
-| ArrayList | $O(1)$ at end | $O(n)$ | $O(1)$ |
-| LinkedList | $O(1)$ at ends | $O(1)$ at ends | $O(n)$ |
-| Stack | $O(1)$ | $O(1)$ | $O(1)$ for top |
-| Queue | $O(1)$ | $O(1)$ | $O(1)$ for front |
-| HashSet | $O(1)$ | $O(1)$ | $O(1)$ |
-| HashMap | $O(1)$ | $O(1)$ | $O(1)$ by key |
-| TreeSet | $O(\log n)$ | $O(\log n)$ | $O(\log n)$ |
-| TreeMap | $O(\log n)$ | $O(\log n)$ | $O(\log n)$ |
