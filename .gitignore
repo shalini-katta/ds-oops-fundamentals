@@ -1,0 +1,6 @@
+# Compiled Java output
+/out/
+*.class
+
+# macOS metadata
+.DS_Store
