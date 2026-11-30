@@ -6,6 +6,7 @@ Related guides:
 
 - [fundamental_data_structures.md](fundamental_data_structures.md): language-neutral data structure concepts.
 - [data_structures.md](data_structures.md): Java-specific implementations and examples.
+- [sql_fundamentals.md](sql_fundamentals.md): language-neutral SQL concepts and query examples.
 
 ## The four OOP concepts
 
