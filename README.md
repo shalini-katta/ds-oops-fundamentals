@@ -1,8 +1,4 @@
-# DS and OOP Fundamentals
-
-Basic knowledge about data structures and object-oriented programming.
-
-## Core Java OOP Demos
+# Core Java OOP Demos
 
 Four small, dependency-free Java programs demonstrate the four core object-oriented programming (OOP) concepts. A separate constructor example is included as well.
 
@@ -29,7 +25,7 @@ javac -version
 
 ## Compile and run
 
-Open a terminal in the `java-examples` directory. Run each demo independently. The commands below work on macOS and Linux; the compiled `.class` files are placed in `out`.
+Open a terminal in the `java-demo` directory. Run each demo independently. The commands below work on macOS and Linux; the compiled `.class` files are placed in `out`.
 
 ```sh
 mkdir -p out
